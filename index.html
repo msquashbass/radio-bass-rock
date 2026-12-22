@@ -123,44 +123,49 @@ mostrarSlide();
 
     <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: stretch; max-width: 1100px; margin: 0 auto; padding: 10px;">
 
-   <!-- Bloco No Estúdio -->
-    <div style="flex: 1; min-width: 320px; max-width: 540px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37; display: flex; flex-direction: column;">
-        <h3 style="color: #d4af37; text-align: center; font-size: 1.3rem; margin-top: 0; margin-bottom: 15px;">📺 No Estúdio</h3>
-        <div style="width: 100%; height: 300px; border-radius: 4px; overflow: hidden;">
-            <iframe 
-                width="100%" 
-                height="100%" 
-                src="https://www.youtube.com/embed/YM6V5dvfTo0?list=RDYM6V5dvfTo0"   
-                title="Rádio Bass Rock" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                allowfullscreen>
-            </iframe>
-        </div>
-    </div>
+   <!-- Container dos 3 blocos lado a lado -->
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: stretch; width: 90%; max-width: 1100px; margin: 20px auto; box-sizing: border-box;">
 
-    <!-- Bloco Top 5 -->
-    <div style="flex: 1; min-width: 320px; max-width: 540px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37;">
-        <h3 style="color: #d4af37; text-align: center; font-size: 1.3rem; margin-top: 0; margin-bottom: 15px;">🎵 Top 5 — Mais Tocadas</h3>
-        <div>
-                <div class="top5-item"><span class="posicao">1º</span><span>TURNSTILE - LOOK OUT FOR ME</span></div>
-                <div class="top5-item"><span class="posicao">2º</span><span>THE ROLLING STONES - MR. CHARM</span></div>
-                <div class="top5-item"><span class="posicao">3º</span><span>SEVENDUST - THRESHOLD</span></div>
-                <div class="top5-item"><span class="posicao">4º</span><span>PLACEBO - HELEN KELLER</span></div>
-                <div class="top5-item"><span class="posicao">5º</span><span>NICKELBACK - BONES FOR THE CROWS</span></div>
+        <!-- Bloco No Estúdio -->
+        <div style="flex: 1; min-width: 280px; max-width: 360px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37; display: flex; flex-direction: column;">
+            <h3 style="color: #d4af37; text-align: center; font-size: 1.2rem; margin-top: 0; margin-bottom: 10px;">📺 No Estúdio</h3>
+            <div style="width: 100%; height: 200px; border-radius: 4px; overflow: hidden; margin-top: auto;">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    src="https://www.youtube.com/embed/YM6V5dvfTo0" 
+                    title="Rádio Bass Rock" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
             </div>
-        
-         </div>
-   <!-- Bloco Enquete Google Forms -->
-    <div style="width: 90%; max-width: 480px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37; margin: 20px auto; box-sizing: border-box;">
-        <h3 style="color: #d4af37; text-align: center; font-size: 1.2rem; margin-top: 0; margin-bottom: 8px;">🗳️ Enquete da Galera</h3>
-        <p style="color: #fff; text-align: center; margin-bottom: 12px; font-size: 1rem;">Qual é o melhor estilo de rock?</p>
-        
-        <div style="text-align: center;">
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdZX-cmSB3_sdexshtbyw6uclIag7lEy3W3M_F8KNM9insqEQ/viewform?usp=header" target="_blank" style="display: inline-block; background: #c00; color: #fff; padding: 12px 24px; border-radius: 6px; font-weight: bold; text-decoration: none; border: 2px solid #d4af37; font-size: 1rem;">
-                ✅ Votar Agora
-            </a>
         </div>
+
+        <!-- Bloco Top 5 -->
+        <div style="flex: 1; min-width: 280px; max-width: 360px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37;">
+            <h3 style="color: #d4af37; text-align: center; font-size: 1.2rem; margin-top: 0; margin-bottom: 10px;">🎵 Top 5 — Mais Tocadas</h3>
+            <div style="color: #fff; font-size: 0.95rem; line-height: 1.8;">
+                <div><span style="color:#d4af37; font-weight:bold;">1º</span> TURNSTILE - LOOK OUT FOR ME</div>
+                <div><span style="color:#d4af37; font-weight:bold;">2º</span> THE ROLLING STONES - MR. CHARM</div>
+                <div><span style="color:#d4af37; font-weight:bold;">3º</span> SEVENDUST - THRESHOLD</div>
+                <div><span style="color:#d4af37; font-weight:bold;">4º</span> PLACEBO - HELEN KELLER</div>
+                <div><span style="color:#d4af37; font-weight:bold;">5º</span> NICKELBACK - BONES FOR THE CROWS</div>
+            </div>
+        </div>
+
+        <!-- Bloco Enquete -->
+        <div style="flex: 1; min-width: 280px; max-width: 360px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37; display: flex; flex-direction: column;">
+            <h3 style="color: #d4af37; text-align: center; font-size: 1.2rem; margin-top: 0; margin-bottom: 8px;">🗳️ Enquete</h3>
+            <p style="color: #fff; text-align: center; margin-bottom: 12px; font-size: 0.95rem;">Qual é o melhor estilo de rock?</p>
+            <div style="text-align: center; margin-top: auto;">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdZX-cW583_idexshtbye6uc11ag71ey3kJ3M_F8X0f9insgEQ/viewform?usp=dialog" target="_blank" style="display: inline-block; background: #c00; color: #fff; padding: 10px 20px; border-radius: 6px; font-weight: bold; text-decoration: none; border: 2px solid #d4af37; font-size: 0.95rem;">
+                    ✅ Votar
+                </a>
+            </div>
+        </div>
+
+    </div>
         
         <p style="color: #ccc; text-align: center; margin-top: 12px; font-size: 0.85rem;">
             Participe!

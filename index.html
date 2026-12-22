@@ -166,26 +166,29 @@ mostrarSlide();
             <img src="radiosnet.png" alt="RadiosNet" style="width: 100%; border-radius: 8px; border: 2px solid #d4af37; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">
         </a>
 
-    </div>         
+    </div>  
+    <!-- Bloco Enquete Google Forms -->
+    <div style="flex: 1; min-width: 320px; max-width: 540px; background: #1a1a1a; padding: 20px; border-radius: 8px; border: 2px solid #d4af37; margin: 0 auto;">
+        <h3 style="color: #d4af37; text-align: center; font-size: 1.3rem; margin-top: 0; margin-bottom: 10px;">🗳️ Enquete da Galera</h3>
+        <p style="color: #fff; text-align: center; margin-bottom: 15px;">Qual é o melhor estilo de rock?</p>
+        
+        <div style="text-align: center;">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdZX-cmSB3_sdexshtbyw6uclIag7lEy3W3M_F8KNM9insqEQ/viewform?usp=dialog" target="_blank" style="display: inline-block; background: #c00; color: #fff; padding: 14px 28px; border-radius: 6px; font-weight: bold; text-decoration: none; border: 2px solid #d4af37; transition: all 0.2s;">
+                ✅ Votar Agora
+            </a>
+        </div>
+        
+        <p style="color: #ccc; text-align: center; margin-top: 15px; font-size: 0.9rem;">
+            Resultado aparece automaticamente na planilha!
+        </p>
+    </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin: 30px auto; max-width: 1200px; padding: 0 5%;">
         <div style="text-align: center; padding: 2rem; border-radius: 12px; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
             <h3 style="color: #f5d329; font-size: 1.3rem; margin-bottom: 0.5rem;">📱 Baixe o App</h3>
             <p style="color: #ccc; font-size: 0.9rem; margin-bottom: 1.2rem;">Ouça de onde estiver, direto do celular!</p>
             <a href="https://webradiobass.com.br/app.html" style="display: inline-block; background: #f5d329; color: #1a1a0a; padding: 0.7rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: bold;">📲 Abrir Página do App</a>
         </div>
-        <!-- Bloco Enquete -->
-    <div style="flex: 1; min-width: 320px; max-width: 540px; background: #1a1a1a; padding: 20px; border-radius: 8px; border: 2px solid #d4af37; margin: 0 auto;">
-        <h3 style="color: #d4af37; text-align: center; font-size: 1.3rem; margin-top: 0; margin-bottom: 15px;">🗳️ Enquete da Galera</h3>
-        <p style="color: #fff; text-align: center; margin-bottom: 15px;">Qual é o melhor estilo de rock?</p>
-        
-        <div style="display: flex; flex-direction: column; gap: 10px;">
-            <button onclick="votar(this, 'rock')" style="background: #222; color: #fff; border: 1px solid #d4af37; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: bold; transition: all 0.2s;">🎸 Rock Clássico</button>
-            <button onclick="votar(this, 'metal')" style="background: #222; color: #fff; border: 1px solid #d4af37; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: bold; transition: all 0.2s;">🔥 Metal</button>
-            <button onclick="votar(this, 'grunge')" style="background: #222; color: #fff; border: 1px solid #d4af37; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: bold; transition: all 0.2s;">🎤 Grunge</button>
-            <button onclick="votar(this, 'punk')" style="background: #222; color: #fff; border: 1px solid #d4af37; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: bold; transition: all 0.2s;">⚡ Punk Rock</button>
-        </div>
-        
-        <p id="resultado-enquete" style="color: #ccc; text-align: center; margin-top: 15px; font-size: 0.9rem;"></p>
+       
     </div>
 
     <script>

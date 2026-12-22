@@ -55,10 +55,13 @@
             <div class="logo">🎸 RÁDIO <span>BASS ROCK</span></div>
         </div>
     </header>
+
     <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-<iframe src="https://player.srvsh.com.br/player-home-page/8158" frameborder="0" width="100%" height="465"></iframe>
-    <iframe src="https://zeno.fm/player/rockbass" width="100%" height="100" frameborder="0" scrolling="no"></iframe><a href="https://zeno.fm/" target="_blank" style="display: block; font-size: 0.9em; line-height: 10px;"></a>
-<style>
+
+    <iframe src="https://player.srvsh.com.br/player-home-page/8158" frameborder="0" width="100%" height="465"></iframe>
+    <iframe src="https://zeno.fm/player/rockbass" width="100%" height="100" frameborder="0" scrolling="no"></iframe>
+
+    <style>
 .slideshow-container { max-width: 100%; position: relative; margin: auto; border-radius: 8px; overflow: hidden; }
 .slide { display: none; }
 .slide img { width: 100%; height: 220px; object-fit: cover; }
@@ -66,11 +69,13 @@
 @keyframes fade { from { opacity: 0.4; } to { opacity: 1; } }
 @media (max-width: 700px) { .slide img { height: 115px; } }
 </style>
+
 <div class="slideshow-container">
   <div class="slide fade"><img src="slide 1.png" alt="Slide 1"></div>
   <div class="slide fade"><img src="slide 2.png" alt="Slide 2"></div>
   <div class="slide fade"><img src="slide 4.png" alt="Slide 3"></div>
 </div>
+
 <script>
 let indice = 0;
 function mostrarSlide() {
@@ -83,8 +88,16 @@ function mostrarSlide() {
 }
 mostrarSlide();
 </script>
-<li><a href="https://player.srvsh.com.br/player-app-multi-plataforma/8158" target="_blank"><img src="https://player.srvsh.com.br/app-multi-plataforma/img-instalar-app-android.png" width="150" height="48" /></a></a></li>    
-    <li><a href="https://player.srvsh.com.br/player-app-multi-plataforma/8158" target="_blank"><img src="https://player.srvsh.com.br/app-multi-plataforma/img-instalar-app-iphone.png" width="150" height="48" /></a>
+
+<div style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap; margin:15px auto;">
+    <a href="https://player.srvsh.com.br/player-app-multi-plataforma/8158" target="_blank">
+        <img src="https://player.srvsh.com.br/app-multi-plataforma/img-instalar-app-android.png" width="150" height="48" />
+    </a>
+    <a href="https://player.srvsh.com.br/player-app-multi-plataforma/8158" target="_blank">
+        <img src="https://player.srvsh.com.br/app-multi-plataforma/img-instalar-app-iphone.png" width="150" height="48" />
+    </a>
+</div>
+
     <ul id="navMenu" class="hidden-mobile">
         <li><a href="index.html">Início</a></li>
         <li><a href="top5.html">Top 5</a></li>
@@ -94,6 +107,7 @@ mostrarSlide();
        <li><a href="servicos.html">Serviços</a></li>
 <li><a href="sobre.html">Sobre Nós</a></li>
     </ul>
+
     <div class="hero">
         <img src="LOGO BASS.jpeg" alt="Rádio Bass Rock">
         <p>24 horas de rock, energia e atitude — direto do estúdio para você!</p>
@@ -110,12 +124,13 @@ mostrarSlide();
   <img src="  " alt="  " style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
 </div>
     </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: flex-start; max-width: 1100px; margin: 0 auto; padding: 10px;">
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: stretch; max-width: 1100px; margin: 0 auto; padding: 10px;">
 
     <!-- Bloco No Estúdio -->
-    <div style="flex: 1; min-width: 320px; max-width: 540px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37;">
+    <div style="flex: 1; min-width: 320px; max-width: 540px; background: #1a1a1a; padding: 15px; border-radius: 8px; border: 2px solid #d4af37; display: flex; flex-direction: column;">
         <h3 style="color: #d4af37; text-align: center; font-size: 1.3rem; margin-top: 0; margin-bottom: 15px;">📺 No Estúdio</h3>
-        <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 4px; margin: 0 auto; max-width: 100%;">
+        <div style="position: relative; padding-bottom: 75%; height: 0; overflow: hidden; border-radius: 4px; margin: 0 auto; max-width: 100%; flex-grow: 1;">
             <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
                     src="https://www.youtube.com/embed/YM6V5dvfTo0" 
                     title="Rádio Moscou - Tudo que eu não sou" 
@@ -139,8 +154,6 @@ mostrarSlide();
 
 </div>
             
-        </div>
-    </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin: 30px auto; max-width: 1200px; padding: 0 5%;">
         <div style="text-align: center; padding: 2rem; border-radius: 12px; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
             <h3 style="color: #f5d329; font-size: 1.3rem; margin-bottom: 0.5rem;">📱 Baixe o App</h3>
@@ -172,6 +185,12 @@ mostrarSlide();
             </div>
         </div>
     </div>
+
+    <div style="text-align: center; margin: 15px auto; padding: 12px; background: #1a1a1a; border-radius: 8px; border: 2px solid #d4af37; max-width: 400px;">
+    <strong style="color: #d4af37; font-size: 17px;">📍 Parnamirim/RN</strong>
+    <p style="color: #fff; margin: 8px 0 0 0; font-size: 16px;" class="clima-temp">🌤️ Temperatura atual: --°C</p>
+</div>
+
     <footer>
         <div class="footer-links">
             <a href="index.html">Início</a>
@@ -181,58 +200,4 @@ mostrarSlide();
             <a href="#">Contato</a>
             <a href="sobre.html">Sobre Nós</a>
         </div>
-        <p>© 2026 Rádio Bass Rock — Todos os direitos reservados.</p>
-        <p>Natal — Rio Grande do Norte • Brasil</p>
-    </footer>
-<script>
-async function pegarClima() {
-    try {
-        const resposta = await fetch('https://api.open-meteo.com/v1/forecast?latitude=-5.9231&longitude=-35.2639&current=temperature_2m&timezone=America%2FRecife');
-        const dados = await resposta.json();
-        const temp = Math.round(dados.current.temperature_2m);
-        document.querySelector('.clima-temp').innerHTML = temp + '°C';
-    } catch { console.log('Não foi possível carregar o clima'); }
-}
-pegarClima();
-</script>
-<div style="text-align: center; margin: 15px auto; padding: 12px; background: #1a1a1a; border-radius: 8px; border: 2px solid #d4af37; max-width: 400px;">
-    <strong style="color: #d4af37; font-size: 17px;">📍 Parnamirim/RN</strong>
-    <p style="color: #fff; margin: 8px 0 0 0; font-size: 16px;" class="clima-temp">🌤️ Temperatura atual: --°C</p>
-</div>
-<div style="text-align:center; margin-top: 10px;">
-  <div id="histats_counter"></div>
-</div>
-        
- <!-- Histats.com  (div with counter) --><div id="histats_counter"></div>
-<!-- Histats.com  START  (aync)-->
-<script type="text/javascript">var _Hasync= _Hasync|| [];
-_Hasync.push(['Histats.start', '1,5062439,4,304,132,77,00011111']);
-_Hasync.push(['Histats.fasi', '1']);
-_Hasync.push(['Histats.track_hits', '']);
-(function() {
-var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
-hs.src = ('//s10.histats.com/js15_as.js');
-(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
-})();</script>
-<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5062439&101" alt="web site hit counter" border="0"></a></noscript>
-<!-- Histats.com  END  -->
-        
-        <script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/6aedc06b8b9c663c37932a4e/1k6obf9mr';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
-</script>
-    <script>
-    function toggleMenu() {
-        const menu = document.getElementById('navMenu');
-        menu.classList.toggle('show');
-    }
-    </script>
-</body>
-</html>
+        <p>© 2026 Rádio Bass Rock — Todos os direitos reserv

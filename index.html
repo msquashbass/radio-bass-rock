@@ -212,4 +212,79 @@ mostrarSlide();
                 <div style="margin-bottom: 12px;"><label style="display: block; color: #fff; margin-bottom: 5px; font-size: 0.9rem;">Seu nome:</label><input type="text" name="nome" required style="width: 100%; padding: 8px; border: none; border-radius: 4px; font-size: 0.9rem; color: #000;"></div>
                 <div style="margin-bottom: 12px;"><label style="display: block; color: #fff; margin-bottom: 5px; font-size: 0.9rem;">Tipo:</label><select name="tipo" style="width: 100%; padding: 8px; border: none; border-radius: 4px; font-size: 0.9rem; color: #000;"><option value="recado">💬 Recado</option><option value="pedido-musica">🎵 Pedido de Música</option><option value="salve">🤘 Salve</option><option value="outro">📝 Outro</option></select></div>
                 <div style="margin-bottom: 15px;"><label style="display: block; color: #fff; margin-bottom: 5px; font-size: 0.9rem;">Sua mensagem:</label><textarea name="mensagem" rows="4" required style="width: 100%; padding: 8px; border: none; border-radius: 4px; font-size: 0.9rem; resize: vertical; color: #000;"></textarea></div>
-                <div style="text-align: center;"><button type="submit" style="background
+                <div style="text-align: center;"><button type="submit" style="background #d4af37; color: #000; font-weight: bold; padding: 10px 25px; border: none; border-radius: 4px; font-size: 0.95rem; cursor: pointer;">✅ Enviar</button></div>
+            </form>
+        </div>
+        <div style="background: #1a1a1a; padding: 20px; border-radius: 8px; border: 2px solid #d4af37;">
+            <h3 style="color: #d4af37; text-align: center; font-size: 1.3rem; margin-bottom: 20px;">📻 Nossa Programação</h3>
+            <div style="color: #fff; font-size: 0.95rem; line-height: 1.8;">
+                <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #333;"><strong style="color: #d4af37;">Segunda a Sexta</strong><br>🕙 06h00 — Pulando da Cama<br>🕙 09h00 — Só na Pressão<br>🕐 12h00 — Atitude Máxima<br>🕔 17h00 — A Hora é Agora<br>🕗 21h00 — Virando clássico<br>🕛 24h00 — Noite à dentro</div>
+                <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #333;"><strong style="color: #d4af37;">Sábado</strong><br>🕗 06h00 — Pulando da Cama<br>🕙 10h00 — É puro Rock<br>🕐 14h00 — Top Todas<br>🕔 18h00 — Pré Aquecimento<br>🕗 20h00 — Saturday Night Fever<br>🕛 24h00 — Noite à dentro</div>
+                <div><strong style="color: #d4af37;">Domingo</strong><br>🎵 Dia todo — Sunday Flash Rock</div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Início</a>
+            <a href="programacao.html">Programação</a>
+            <a href="noticias.html">Notícias</a>
+            <a href="https://github.com/msquashbass/radio-bass-rock/raw/main/App-RADIOBASSROCK.apk" target="_blank">⬇️ Baixar App</a>
+            <a href="#">Contato</a>
+            <a href="sobre.html">Sobre Nós</a>
+        </div>
+        <p>© 2026 Rádio Bass Rock — Todos os direitos reservados.</p>
+        <p>Natal — Rio Grande do Norte • Brasil</p>
+    </footer>
+<script>
+async function pegarClima() {
+    try {
+        const resposta = await fetch('https://api.open-meteo.com/v1/forecast?latitude=-5.9231&longitude=-35.2639&current=temperature_2m&timezone=America%2FRecife');
+        const dados = await resposta.json();
+        const temp = Math.round(dados.current.temperature_2m);
+        document.querySelector('.clima-temp').innerHTML = temp + '°C';
+    } catch { console.log('Não foi possível carregar o clima'); }
+}
+pegarClima();
+</script>
+<div style="text-align: center; margin: 15px auto; padding: 12px; background: #1a1a1a; border-radius: 8px; border: 2px solid #d4af37; max-width: 400px;">
+    <strong style="color: #d4af37; font-size: 17px;">📍 Parnamirim/RN</strong>
+    <p style="color: #fff; margin: 8px 0 0 0; font-size: 16px;" class="clima-temp">🌤️ Temperatura atual: --°C</p>
+</div>
+<div style="text-align:center; margin-top: 10px;">
+  <div id="histats_counter"></div>
+</div>
+        
+ <!-- Histats.com  (div with counter) --><div id="histats_counter"></div>
+<!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,5062439,4,304,132,77,00011111']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5062439&101" alt="web site hit counter" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+        
+        <script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6aedc06b8b9c663c37932a4e/1k6obf9mr';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+    <script>
+    function toggleMenu() {
+        const menu = document.getElementById('navMenu');
+        menu.classList.toggle('show');
+    }
+    </script>
+</body>
+</html>
